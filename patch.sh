@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: MIT
 
 FILE_NAME=test
 GLIBC_VERSION=2.23
@@ -21,4 +22,3 @@ patchelf --replace-needed libc.so.6 ./libc-${GLIBC_VERSION}.so ./${FILE_NAME}
 patchelf --set-interpreter ./ld-${GLIBC_VERSION}.so ./${FILE_NAME}
 
 #gdb ${FILE_NAME}
-
