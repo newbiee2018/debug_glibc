@@ -1,0 +1,29 @@
+# Extracted glibc trees created locally in the repo
+/2.*/
+
+# Copied runtime files used for patched binaries
+libc-*.so
+ld-*.so
+ld-linux*.so*
+
+# Local test binaries and objects
+*.out
+*.o
+*.a
+*.bin
+test
+a.out
+
+# Core dumps and crash artifacts
+core
+core.*
+*.core
+
+# Debugger artifacts
+.gdb_history
+.gdbinit.local
+gmon.out
+
+# Python cache
+__pycache__/
+*.pyc
